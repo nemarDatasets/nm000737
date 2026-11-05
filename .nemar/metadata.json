@@ -1,0 +1,72 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Hu, Yinying": {
+      "orcid": "0000-0002-5459-8728"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/osf.io/hmvsu",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-025-05574-9",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000737",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000737",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Dataset of natural conversations about appearance using fNIRS",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "101 MB (32 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 31 healthy participants engaged in natural face-to-face conversations about appearance with a confederate. Each continuous recording includes three 5-minute conversations (pre-test talk, fat talk, post-test talk). The data are provided in BIDS-NIRS format (SNIRF) with raw continuous-wave intensity at 760 and 850 nm, recorded with a NIRx device.",
+  "methods_description": "Continuous-wave fNIRS (NIRx; wavelengths 760 and 850 nm) was recorded during one continuous session per participant containing three 5-minute conversations with a confederate. Optode positions are template (MNI-like) 3-D positions. Original SNIRF files were converted to BIDS-NIRS with metadata tags minimized, and events were taken from the SNIRF stimulus markers.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "natural conversation"
+    },
+    {
+      "term": "body image"
+    },
+    {
+      "term": "fat talk"
+    },
+    {
+      "term": "hyperscanning"
+    }
+  ],
+  "source_hash": "80148915e2b1eadb56ef835da37cc4186aa678dcee43f14251971f24e53e9a4c"
+}
