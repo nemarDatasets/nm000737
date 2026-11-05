@@ -1,11 +1,40 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS during natural conversations about appearance (Hu et al. 2025)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 31 healthy participants during natural conversations about appearance with a confederate. Each continuous recording includes three 5-minute conversations (pre-test talk, fat talk, post-test talk). Data are continuous-wave NIRx recordings at 760 and 850 nm, converted to BIDS-NIRS (SNIRF) with events and template optode positions.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at 760 and 850 nm. Each participant had one continuous recording with three 5-minute conversations with a confederate. Optode positions are template positions from a virtual registration method. Original SNIRF signals were copied unchanged into BIDS-NIRS, with no filtering or resampling.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Hu, Yinying": {
       "orcid": "0000-0002-5459-8728"
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "natural conversation"
+    },
+    {
+      "term": "fat talk"
+    },
+    {
+      "term": "Body Image",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001828"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "SNIRF"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17605/osf.io/hmvsu",
@@ -28,45 +57,33 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Dataset of natural conversations about appearance using fNIRS",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "101 MB (32 files)"
+    "1.86 GB (692 files)"
   ],
   "formats": [
+    ".hdr",
     ".json",
+    ".m",
+    ".mat",
+    ".md",
+    ".nirs",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tif",
+    ".tri",
+    ".tsv",
+    ".txt",
+    ".wl1",
+    ".wl2",
+    ".xlsx",
+    ".zip"
   ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 31 healthy participants engaged in natural face-to-face conversations about appearance with a confederate. Each continuous recording includes three 5-minute conversations (pre-test talk, fat talk, post-test talk). The data are provided in BIDS-NIRS format (SNIRF) with raw continuous-wave intensity at 760 and 850 nm, recorded with a NIRx device.",
-  "methods_description": "Continuous-wave fNIRS (NIRx; wavelengths 760 and 850 nm) was recorded during one continuous session per participant containing three 5-minute conversations with a confederate. Optode positions are template (MNI-like) 3-D positions. Original SNIRF files were converted to BIDS-NIRS with metadata tags minimized, and events were taken from the SNIRF stimulus markers.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "natural conversation"
-    },
-    {
-      "term": "body image"
-    },
-    {
-      "term": "fat talk"
-    },
-    {
-      "term": "hyperscanning"
-    }
-  ],
-  "source_hash": "80148915e2b1eadb56ef835da37cc4186aa678dcee43f14251971f24e53e9a4c"
+  "source_hash": "ef6173aec977ade86acb10a04ef4afb470e15ae55994a885116eb228454b439c"
 }
