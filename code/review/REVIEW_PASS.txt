@@ -1,0 +1,3 @@
+REVIEW FIX resolved and re-gated (coordinator, 2026-11-05T04:06:54Z)
+review: R6/reviews/osf_hmvsu.md
+verification: R6/reviews/verify/osf_hmvsu.md (VERIFY: RESOLVED, every P0/P1 checked against the current tree); GATE_OK on 911207ec88

@@ -1,0 +1,45 @@
+{
+ "id": "osf_hmvsu",
+ "cid": "osf:hmvsu",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 901,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 620,
+   "warning:JSON_KEY_RECOMMENDED": 280,
+   "warning:TOO_FEW_AUTHORS": 1
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 31,
+  "ok": 31,
+  "data_exact": 31,
+  "n_times_ok": 31,
+  "time_equal": 31,
+  "mne_ok": 31
+ },
+ "events": {
+  "expected": 331,
+  "tsv": 331,
+  "src_stim_rows": 331,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 0
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 192,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 192,
+ "bytes": 106545252,
+ "subjects": 31,
+ "hours": 13.868,
+ "verdict": "GATE_OK",
+ "reasons": []
+}

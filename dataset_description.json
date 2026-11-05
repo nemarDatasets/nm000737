@@ -1,5 +1,5 @@
 {
-  "Name": "Dataset of natural conversations about appearance using fNIRS",
+  "Name": "fNIRS during natural conversations about appearance (Hu et al. 2025)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",

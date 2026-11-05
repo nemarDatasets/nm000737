@@ -1,0 +1,13 @@
+{
+ "task": "conversation",
+ "subjects_expected": 31,
+ "subjects_evidence": "31 recording folders; participant_ID.xlsx lists participants 1-31; paper: 'Thirty-one female participants'",
+ "participants_note": [
+  "The release has per-participant tables that are not merged into participants.tsv: data/subjective report/demographics.xlsx (age, gender, height, weight, BMI) and questionnaire.xlsx (OBCS, BISS and PANAS scores after each conversation). data/fNIRS data/participant_ID.xlsx links participant numbers to recording folders.",
+  "BIDS label sub-pNNN corresponds to participant NNN in those release tables."
+ ],
+ "events_note": "In 28 of 31 recordings every marker has code 255; three recordings use codes 1, 2, 4 and 8. Durations (10 s) are the value stored in the SNIRF stim data, not the conversation length. The paper (Data Records) states that the .tri rows 1-2, 4-5 and 7-8 mark the start and end of the pre-test talk, fat talk and post-test talk (5 minutes each); recordings with 10 or 11 markers contain additional markers, so check the marker spacing before applying that row rule.",
+ "not_converted_note": "Task label: conversation = one continuous recording with three 5-minute conversations with a confederate (pre-test talk, fat talk, post-test talk), as described in the paper. The .nirs and NIRx (.wl1/.wl2/.hdr/.tri) copies of the same recordings, the behavioural motion-energy files and the conversation transcripts are not converted.",
+ "coord_description": "Optode positions as stored in the source SNIRF probe (3-D, mm), not transformed. They are identical in all recordings, and the paper states that channels were placed on the cortex with a virtual registration method, so they are template positions, not individual digitisations. The source does not name the coordinate frame.",
+ "coord_system": "Other"
+}
