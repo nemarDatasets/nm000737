@@ -1,0 +1,52 @@
+# Dataset of natural conversations about appearance using fNIRS
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Source
+
+- Repository: osf (osf:hmvsu)
+- Dataset DOI: https://doi.org/10.17605/osf.io/hmvsu
+- URL: https://doi.org/10.17605/OSF.IO/HMVSU
+- Creators (repository metadata): Hu, Yinying
+- Publication year: 2025
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+- Associated paper: doi:10.1038/s41597-025-05574-9 (Dataset of natural conversations about appearance using fNIRS) [paper link (confirmed, repo;reverse;title)]
+
+## Contents of this copy
+
+- Recordings converted: 31 of 31 selected (snirf files in the release); subjects: 31; total duration: 13.868 h.
+- fNIRS recording files found by the census, by format: {'snirf': 31, 'nirs': 31, 'nirx': 31}. Only the snirf files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'tif': 62, 'hdr': 31, 'nirs': 31, 'wl1': 31, 'mat': 31, 'roh': 31, 'tri': 31, 'wl2': 31, 'xlsx': 5, 'm': 2}. They stay available from the source repository.
+- Task label: conversation = one continuous recording with three 5-minute conversations with a confederate (pre-test talk, fat talk, post-test talk), as described in the paper. The .nirs and NIRx (.wl1/.wl2/.hdr/.tri) copies of the same recordings, the behavioural motion-energy files and the conversation transcripts are not converted.
+- Tasks (BIDS task labels): conversation.
+- Device (census): NIRx.
+- Wavelengths (census, nm): 760; 850.
+- Signal type (census): raw CW intensity (Homer .nirs d); raw CW intensity (NIRx .wl1/.wl2); raw CW intensity (SNIRF dataType 1).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 2480}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 31 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
+- The release has per-participant tables that are not merged into participants.tsv: data/subjective report/demographics.xlsx (age, gender, height, weight, BMI) and questionnaire.xlsx (OBCS, BISS and PANAS scores after each conversation). data/fNIRS data/participant_ID.xlsx links participant numbers to recording folders.
+- BIDS label sub-pNNN corresponds to participant NNN in those release tables.
+- Census value, population: Healthy (source: paper (gold)).
+
+## Conversion
+
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 31 of 31 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+
+## Optode positions
+
+- Positions stored in the source files were kept as they are (dimensions seen: [3]). Coordinate frame: Optode positions as stored in the source SNIRF probe (3-D, mm), not transformed. They are identical in all recordings, and the paper states that channels were placed on the cortex with a virtual registration method, so they are template positions, not individual digitisations. The source does not name the coordinate frame.
+- Census position class: (a) MNI / template 3D.
+
+## Events
+
+- 331 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- In 28 of 31 recordings every marker has code 255; three recordings use codes 1, 2, 4 and 8. Durations (10 s) are the value stored in the SNIRF stim data, not the conversation length. The paper (Data Records) states that the .tri rows 1-2, 4-5 and 7-8 mark the start and end of the pre-test talk, fat talk and post-test talk (5 minutes each); recordings with 10 or 11 markers contain additional markers, so check the marker spacing before applying that row rule.
+- Condition labels found by the census: 255; 1; 2; 4; 8.
+

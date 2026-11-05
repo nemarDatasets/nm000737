@@ -1,0 +1,10 @@
+{
+  "TaskName": "conversation",
+  "SamplingFrequency": 7.62939,
+  "NIRSChannelCount": 80,
+  "NIRSSourceOptodeCount": 16,
+  "NIRSDetectorOptodeCount": 16,
+  "RecordingDuration": 1579.02,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx Medizintechnik GmbH"
+}

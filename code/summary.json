@@ -1,0 +1,12 @@
+{
+  "id": "osf_hmvsu",
+  "cid": "osf:hmvsu",
+  "format": "snirf",
+  "n_selected": 31,
+  "n_ok": 31,
+  "n_fail": 0,
+  "subjects": 31,
+  "hours": 13.868,
+  "rt_all": true,
+  "converter_commit": "911207ec88"
+}

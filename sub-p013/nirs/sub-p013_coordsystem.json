@@ -1,0 +1,5 @@
+{
+  "NIRSCoordinateSystem": "Other",
+  "NIRSCoordinateUnits": "mm",
+  "NIRSCoordinateSystemDescription": "Optode positions as stored in the source SNIRF probe (3-D, mm), not transformed. They are identical in all recordings, and the paper states that channels were placed on the cortex with a virtual registration method, so they are template positions, not individual digitisations. The source does not name the coordinate frame."
+}
