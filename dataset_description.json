@@ -24,5 +24,8 @@
       "URL": "https://doi.org/10.17605/OSF.IO/HMVSU"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41597-025-05574-9)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/s41597-025-05574-9).",
+  "EthicsApprovals": [
+    "This study received ethical approval from the Human Participants Ethics Committee of Shanghai Normal University (2022-069)."
+  ]
 }

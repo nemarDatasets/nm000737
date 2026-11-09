@@ -57,3 +57,19 @@ Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout VARIES, 0 outlier recordings.
 - Paper (not included as PDF: licence/availability): https://doi.org/10.1038/s41597-025-05574-9
+
+## Paper and verification
+
+- Data descriptor: Yinying Hu (first author) (2025). Dataset of natural conversations about appearance using fNIRS. Scientific Data. https://doi.org/10.1038/s41597-025-05574-9
+- Association with this dataset: confirmed (data statement: data descriptor; dataset on OSF 10.17605/OSF.IO/HMVSU / deposit ReferencesAndLinks doi:10.17605/osf.io/hmvsu and doi:10.1038/s41597-025-05574-9; N: 31 female participants / deposit 31 sub-* folders; task: natural conversations (pre-test talk, fat talk, post-test talk) with a confederate / deposit TaskName conversation; device: NIRSport, 16 emitters, 16 detectors, 40 channels, 3 cm, 7.6 Hz, 760/850 nm / deposit NIRx Medizintechnik GmbH, NIRSport, 16 src, 16 det, 40 pairs, 760/8 [...]; authors: Hu Y. et al. (Scientific Data 2025, Shanghai Normal University) / deposit Authors: Hu, Yinying).
+- Checked against this deposit at commit 64c021590b51 (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- No copy of the data descriptor in this deposit: the licence of the available copy (creativecommons.org/licenses/by-nc-nd/4.0/) does not allow redistribution; citation and short quotes only.
+- Agrees (6): device.wavelengths_nm (760, 850); device.sampling_rate_hz (7.6); placement.n_sources (16); placement.n_detectors (16); placement.n_channels (40); participants.n (31).
+- Filled in from the data descriptor (2): ManufacturersModelName = NIRSport in *_nirs.json (31 files) (doi:10.1038/s41597-025-05574-9, Methods > fNIRS data acquisition, paragraph 9); EthicsApprovals = This study received ethical approval from the Human Participants Ethics Committee of Shanghai Normal University (2022-06 [...] in dataset_description.json (doi:10.1038/s41597-025-05574-9, Methods > Participants, paragraph 5).
+- Stated by the data descriptor, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (9): placement.sd_distance_mm (30); placement.holder (two 4 x 4 probe boards); placement.regions (frontal, parietal); placement.digitized (no); participants.age_mean (19.55); participants.age_sd (0.89); participants.age_range (18, 21); participants.age_unit (years); participants.population (adults).
+- Disagrees (1): device.make: deposit NIRx Medizintechnik GmbH, data descriptor Hanxiang Company. The data were kept; see Known issues.
+- Ethics (data descriptor): "This study received ethical approval from the Human Participants Ethics Committee of Shanghai Normal University (2022-069)." (doi:10.1038/s41597-025-05574-9, Methods > Participants, paragraph 5); consent: "All participants provided informed consent and voluntarily agreed to take part in the study. || The consent explicitly included permission for the anonymous and open publication of their data, includi [...]".
+
+## Known issues
+
+- Paper/report check, device.make: the data descriptor states Hanxiang Company (doi:10.1038/s41597-025-05574-9, Methods > fNIRS data acquisition, paragraph 9); the deposited data show NIRx Medizintechnik GmbH (match note: company as written (probably the Chinese supplier); NIRSport is a NIRx model and the files' header says NIRx Medizintechnik GmbH). The data were kept as released (raw data are the reference).
