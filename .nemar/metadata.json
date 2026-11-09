@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during natural conversations about appearance (Hu et al. 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 31 healthy participants during natural conversations about appearance with a confederate. Each continuous recording includes three 5-minute conversations (pre-test talk, fat talk, post-test talk). Data are continuous-wave NIRx recordings at 760 and 850 nm, converted to BIDS-NIRS (SNIRF) with events and template optode positions.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at 760 and 850 nm. Each participant had one continuous recording with three 5-minute conversations with a confederate. Optode positions are template positions from a virtual registration method. Original SNIRF signals were copied unchanged into BIDS-NIRS, with no filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 31 female participants during natural face-to-face conversations about appearance with a confederate. Each continuous recording includes three 5-minute conversations (pre-test talk, fat talk, post-test talk), acquired with a 40-channel NIRSport system at 760/850 nm over frontal and parietal regions. This is a BIDS-NIRS (SNIRF) conversion of the public OSF release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport system (16 sources, 16 detectors, 40 channels, 3 cm source-detector distance, 7.6 Hz sampling rate, wavelengths 760 and 850 nm). Participants held three consecutive 5-minute conversations with a confederate. Optode positions are template positions, not individually digitised. Raw SNIRF files were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,23 +16,19 @@
       "term": "fNIRS"
     },
     {
+      "term": "Near-infrared spectroscopy"
+    },
+    {
       "term": "natural conversation"
+    },
+    {
+      "term": "body image"
     },
     {
       "term": "fat talk"
     },
     {
-      "term": "Body Image",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001828"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "SNIRF"
+      "term": "hyperscanning-free social interaction"
     }
   ],
   "related_identifiers": [
@@ -85,5 +81,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "ef6173aec977ade86acb10a04ef4afb470e15ae55994a885116eb228454b439c"
+  "source_hash": "01d39c445cdc3cb3cac2951a458e16d5c1607c4752a669373e20d7ecbb24ddae"
 }
