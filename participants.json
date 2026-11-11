@@ -1,5 +1,17 @@
 {
   "participant_id": {
     "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+  },
+  "age": {
+    "Description": "Age of the participant, as given per participant by the source table",
+    "Units": "year",
+    "Source": "Per-participant values from the source table sourcedata/osf_hmvsu/data/subjective report/demographics.xlsx (sheet 1 'Sheet1', column 'age (years)'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
+  },
+  "sex": {
+    "Description": "Sex of the participant, as given per participant by the source table",
+    "Levels": {
+      "F": "female"
+    },
+    "Source": "Per-participant values from the source table sourcedata/osf_hmvsu/data/subjective report/demographics.xlsx (sheet 1 'Sheet1', column 'gender'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
   }
 }
