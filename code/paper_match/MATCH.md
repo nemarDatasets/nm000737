@@ -2,7 +2,7 @@
 
 - Data descriptor: Yinying Hu (first author) (2025). Dataset of natural conversations about appearance using fNIRS. Scientific Data. https://doi.org/10.1038/s41597-025-05574-9
 - Association: confirmed (data statement: data descriptor; dataset on OSF 10.17605/OSF.IO/HMVSU / deposit ReferencesAndLinks doi:10.17605/osf.io/hmvsu and doi:10.1038/s41597-025-05574-9; N: 31 female participants / deposit 31 sub-* folders; task: natural conversations (pre-test talk, fat talk, post-test talk) with a confederate / deposit TaskName conversation; device: NIRSport, 16 emitters, 16 detectors, 40 channels, 3 cm, 7.6 Hz, 760/850 nm / deposit NIRx Medizintechnik GmbH, NIRSport, 16 src, 16 det, 40 pairs, 760/8 [...]; authors: Hu Y. et al. (Scientific Data 2025, Shanghai Normal University) / deposit Authors: Hu, Yinying).
-- Match made by the facts lane against commit 64c021590b510b8987791b4d78df2f84efa4be4d; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 64c021590b51 of this dataset.
 - Licence of the copy used: creativecommons.org/licenses/by-nc-nd/4.0/ (no redistribution: quotes cut to 200 characters).
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
