@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS during natural conversations about appearance (Hu et al. 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 31 female participants during natural face-to-face conversations about appearance with a confederate. Each continuous recording includes three 5-minute conversations (pre-test talk, fat talk, post-test talk), acquired with a 40-channel NIRSport system at 760/850 nm over frontal and parietal regions. This is a BIDS-NIRS (SNIRF) conversion of the public OSF release.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport system (16 sources, 16 detectors, 40 channels, 3 cm source-detector distance, 7.6 Hz sampling rate, wavelengths 760 and 850 nm). Participants held three consecutive 5-minute conversations with a confederate. Optode positions are template positions, not individually digitised. Raw SNIRF files were converted to BIDS without filtering or resampling.",
+  "title": "fNIRS during natural conversations about appearance, including fat talk, in young women (Hu et al. 2025)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 31 young women during natural conversations with a confederate about appearance. Each continuous recording includes a pre-test talk, a fat talk, and a post-test talk, each lasting five minutes. Data were acquired with a 40-channel NIRSport system (760/850 nm) covering frontal and parietal regions. They are provided in BIDS-NIRS format with SNIRF files.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport system (16 sources, 16 detectors, 40 channels, 3 cm source-detector distance, 7.6 Hz sampling rate, 760 and 850 nm). Participants held three 5-minute conversations with a confederate in one continuous recording. Optode positions are template positions, not individual digitisations. Raw continuous-wave intensity SNIRF files were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,19 +16,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "Near-infrared spectroscopy"
-    },
-    {
       "term": "natural conversation"
-    },
-    {
-      "term": "body image"
     },
     {
       "term": "fat talk"
     },
     {
-      "term": "hyperscanning-free social interaction"
+      "term": "Body Image",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001828"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "young women"
     }
   ],
   "related_identifiers": [
@@ -81,5 +83,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "01d39c445cdc3cb3cac2951a458e16d5c1607c4752a669373e20d7ecbb24ddae"
+  "source_hash": "64c5fba22d3b27c638e0a9921777c2e21da1a26cc518520d8bb14e3a5457d953"
 }
