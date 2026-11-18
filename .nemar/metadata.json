@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during natural conversations about appearance, including fat talk, in young women (Hu et al. 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 31 young women during natural conversations with a confederate about appearance. Each continuous recording includes three 5-minute conversations: a pre-test talk, a fat talk, and a post-test talk. Data were acquired with a 40-channel NIRSport system covering frontal and parietal regions at 760 and 850 nm, and are provided in BIDS-NIRS (SNIRF) format.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRSport device (16 sources, 16 detectors, 40 channels, 3 cm source-detector distance, 7.6 Hz sampling, 760/850 nm wavelengths) over frontal and parietal areas. Each participant had one recording containing three 5-minute conversations with a confederate. Event markers denote the start and end of each conversation. Optode positions are template positions rather than individual digitisations.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 31 young women during natural conversations with a confederate about appearance, including fat talk. Each continuous recording contains three 5-minute conversations (pre-test talk, fat talk, post-test talk). Data were recorded with a NIRx NIRSport system (40 channels, 760/850 nm, 7.6 Hz) over frontal and parietal regions and are provided in BIDS-NIRS (SNIRF) format.",
+  "methods_description": "fNIRS was recorded with a NIRSport system with 16 sources and 16 detectors forming 40 channels at 3 cm separation, sampled at 7.6 Hz at 760 and 850 nm. Participants held three consecutive 5-minute conversations with a confederate (pre-test talk, fat talk, post-test talk). Optode positions are template positions rather than individual digitisations.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,7 +25,7 @@
       "term": "body image"
     },
     {
-      "term": "hyperscanning-free social interaction"
+      "term": "hyperscanning"
     },
     {
       "term": "young women"
@@ -95,5 +95,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "a1d88ed73d7d3fce88905577e5ea840c19f485db7965b8ef596c0d3058de04a7"
+  "source_hash": "a74d9c798bc3812675353178c06f4ce5dd14e67565581b9560031c78cc1e97fa"
 }
