@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during natural conversations about appearance, including fat talk, in young women (Hu et al. 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 31 young women during natural conversations with a confederate about appearance. Each continuous recording includes three 5-minute conversations: pre-test talk, fat talk, and post-test talk. Data were acquired with a 40-channel NIRx NIRSport system covering frontal and parietal regions and are provided in BIDS-NIRS (SNIRF) format.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRSport system (16 sources, 16 detectors, 40 channels, 760/850 nm, 7.6 Hz) during one continuous session with three 5-minute conversations with a confederate. Optode positions are template positions, and event markers denote the start and end of each conversation.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 31 young women during natural conversations with a confederate about appearance. Each continuous recording includes three 5-minute conversations: a pre-test talk, a fat talk, and a post-test talk. Data were acquired with a 40-channel NIRSport system covering frontal and parietal regions at 760 and 850 nm, and are provided in BIDS-NIRS (SNIRF) format.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRSport device (16 sources, 16 detectors, 40 channels, 3 cm source-detector distance, 7.6 Hz sampling, 760/850 nm wavelengths) over frontal and parietal areas. Each participant had one recording containing three 5-minute conversations with a confederate. Event markers denote the start and end of each conversation. Optode positions are template positions rather than individual digitisations.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,9 +22,7 @@
       "term": "fat talk"
     },
     {
-      "term": "Body Image",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001828"
+      "term": "body image"
     },
     {
       "term": "hyperscanning-free social interaction"
@@ -55,6 +53,20 @@
       "relation_type": "IsDescribedBy"
     }
   ],
+  "funding_references": [
+    {
+      "funder_name": "Zhejiang Provincial Natural Science Foundation of China",
+      "award_number": "LMS25C090002"
+    },
+    {
+      "funder_name": "National Natural Science Foundation of China",
+      "award_number": "62207025"
+    },
+    {
+      "funder_name": "National Natural Science Foundation of China",
+      "award_number": "62337001"
+    }
+  ],
   "resource_type_general": "Dataset",
   "resource_type_specific": "fNIRS Dataset",
   "modalities": [
@@ -83,19 +95,5 @@
     ".xlsx",
     ".zip"
   ],
-  "funding_references": [
-    {
-      "funder_name": "Zhejiang Provincial Natural Science Foundation of China",
-      "award_number": "LMS25C090002"
-    },
-    {
-      "funder_name": "National Natural Science Foundation of China",
-      "award_number": "62207025"
-    },
-    {
-      "funder_name": "National Natural Science Foundation of China",
-      "award_number": "62337001"
-    }
-  ],
-  "source_hash": "69729b57e5c0d6e37224f01f2d81225343060b14491a5e01ff233591ff3c31e1"
+  "source_hash": "a1d88ed73d7d3fce88905577e5ea840c19f485db7965b8ef596c0d3058de04a7"
 }
