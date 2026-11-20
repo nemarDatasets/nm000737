@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS during natural conversations about appearance, including fat talk, in young women (Hu et al. 2025)",
+  "Name": "Dataset of natural conversations about appearance using fNIRS",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
