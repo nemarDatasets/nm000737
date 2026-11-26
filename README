@@ -74,3 +74,7 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 ## Known issues
 
 - Paper/report check, device.make: the data descriptor states Hanxiang Company (doi:10.1038/s41597-025-05574-9, Methods > fNIRS data acquisition, paragraph 9); the deposited data show NIRx Medizintechnik GmbH (match note: company as written (probably the Chinese supplier); NIRSport is a NIRx model and the files' header says NIRx Medizintechnik GmbH). The data were kept as released (raw data are the reference).
+
+## Identifier-screen note (added 2026-11-26)
+
+NEMAR's identifier screen reports 2 `local-user-path` finding(s) in this dataset. All are in files of the source release copied unchanged into `sourcedata/` (git-annex content, kept byte-identical to the release): `sourcedata/osf_hmvsu/fNIRS data analysis/code/fNIRS_data_check.m`, `sourcedata/osf_hmvsu/fNIRS data analysis/code/fNIRS_data_preprocess.m`. Here, the authors' analysis scripts or environment file name the user folder of the computer they were written on (hard-coded input/output paths). They are computer account names of the release's authors or of the lab computer, not participant information, and no participant name or identifier appears in these paths. To re-run a script, replace the path with a location on your own computer.

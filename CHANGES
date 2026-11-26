@@ -1,3 +1,7 @@
+1.0.12 2026-11-26
+  - README: identifier-screen note on the 2 `local-user-path` finding(s), all in source-release files kept unchanged in `sourcedata/` (authors' or lab-computer account folders in script/log paths, no participant information).
+  - Privacy hygiene: replaced the personal Voyager home path in the PATH line of `code/pipeline/fnirs_deposit.sh` with `$HOME/bin`. No data changed.
+
 1.0.11
   - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
