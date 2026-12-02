@@ -1,5 +1,8 @@
 # Dataset of natural conversations about appearance using fNIRS
 
+## What this dataset is
+
+BIDS (raw) fNIRS dataset: Dataset of natural conversations about appearance using fNIRS. This deposit contains 31 participant(s); 62 SNIRF recording(s); task(s): conversation. Source record: https://doi.org/10.17605/OSF.IO/HMVSU.
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1038%2Fs41597--025--05574--9-blue)](https://doi.org/10.1038/s41597-025-05574-9)
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
@@ -20,9 +23,9 @@ Hu, Yinying. "Dataset of natural conversations about appearance using fNIRS". ht
 - Associated paper: doi:10.1038/s41597-025-05574-9 (Dataset of natural conversations about appearance using fNIRS) [paper link (confirmed, repo;reverse;title)]
 
 
-## Licence and ethics status (2026-12-01)
+## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
 - Ethics approvals recorded in dataset_description.json: This study received ethical approval from the Human Participants Ethics Committee of Shanghai Normal University (2022-069)..
 
 
@@ -69,7 +72,7 @@ Hu, Yinying. "Dataset of natural conversations about appearance using fNIRS". ht
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- sourcedata/osf_hmvsu/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/osf_hmvsu/: the original release files original data archive (auxiliary document/image files removed) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout VARIES, 0 outlier recordings.

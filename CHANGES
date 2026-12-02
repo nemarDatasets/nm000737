@@ -1,3 +1,14 @@
+1.0.14 2026-12-02
+  - Replaced local user path with relative path in sourcedata/osf_hmvsu/fNIRS data analysis/code/fNIRS_data_check.m.
+  - Replaced local user path with relative path in sourcedata/osf_hmvsu/fNIRS data analysis/code/fNIRS_data_preprocess.m.
+  - removed 67 auxiliary document/image/debris file(s).
+  - generated factual overview section from dataset metadata.
+  - repaired false no-licence boilerplate for open SPDX licence.
+  - updated sourcedata provenance note in README.
+  - updated wording in sourcedata/README.
+  - updated sourcedata provenance note in sourcedata/README.
+  - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
+
 1.0.13 2026-12-02
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.
