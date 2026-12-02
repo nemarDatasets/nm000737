@@ -1,8 +1,13 @@
-# fNIRS during natural conversations about appearance, including fat talk, in young women (Hu et al. 2025)
+# Dataset of natural conversations about appearance using fNIRS
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1038%2Fs41597--025--05574--9-blue)](https://doi.org/10.1038/s41597-025-05574-9)
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+
+
+## Citation and contact
+
+Hu, Yinying. "Dataset of natural conversations about appearance using fNIRS". https://doi.org/10.17605/OSF.IO/HMVSU. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 
@@ -13,6 +18,17 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 - Publication year: 2025
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 - Associated paper: doi:10.1038/s41597-025-05574-9 (Dataset of natural conversations about appearance using fNIRS) [paper link (confirmed, repo;reverse;title)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: This study received ethical approval from the Human Participants Ethics Committee of Shanghai Normal University (2022-069)..
+
+
+## At a glance
+
+- 31 participant(s); 62 SNIRF recording(s); task(s): conversation; device (sidecar): NIRx Medizintechnik GmbH NIRSport; sampling 7.62939 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 

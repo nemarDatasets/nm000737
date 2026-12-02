@@ -1,3 +1,11 @@
+1.0.13 2026-12-02
+  - Enrichment: SourceDatasets DOI bare.
+  - Enrichment: README citation section.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Enrichment: removed 3 doc/image files.
+  - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
+
 1.0.12 2026-11-26
   - README: identifier-screen note on the 2 `local-user-path` finding(s), all in source-release files kept unchanged in `sourcedata/` (authors' or lab-computer account folders in script/log paths, no participant information).
   - Privacy hygiene: replaced the personal Voyager home path in the PATH line of `code/pipeline/fnirs_deposit.sh` with `$HOME/bin`. No data changed.

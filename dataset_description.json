@@ -20,7 +20,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.17605/osf.io/hmvsu",
+      "DOI": "10.17605/osf.io/hmvsu",
       "URL": "https://doi.org/10.17605/OSF.IO/HMVSU"
     }
   ],
@@ -32,5 +32,5 @@
     "Zhejiang Provincial Natural Science Foundation of China (No. LMS25C090002)",
     "National Natural Science Foundation of China (Nos. 62207025, 62337001)"
   ],
-  "Version": "1.0.12"
+  "Version": "1.0.13"
 }
