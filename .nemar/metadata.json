@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset of natural conversations about appearance using fNIRS",
-  "description": "This dataset contains continuous functional near-infrared spectroscopy (fNIRS) recordings from 31 young women during natural conversations about appearance with a confederate. Each recording includes three 5-minute conversations: a pre-test talk, a fat talk, and a post-test talk. Data were acquired with a 40-channel NIRSport system covering frontal and parietal regions and are provided in BIDS-NIRS (SNIRF) format.",
-  "methods_description": "fNIRS was recorded with an NIRSport system (16 sources, 16 detectors, 40 channels, 3 cm source-detector distance, 7.6 Hz sampling, 760/850 nm wavelengths). Participants held three consecutive 5-minute conversations with a confederate. Channel positions are template positions placed with a virtual registration method. SNIRF files were converted to BIDS without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 31 female participants during natural conversations with a confederate about appearance. Each continuous recording includes three 5-minute conversations: a pre-test talk, a fat talk, and a post-test talk. Data were acquired with a NIRx NIRSport system and are provided in BIDS-NIRS format (SNIRF).",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport system (16 sources, 16 detectors, 40 channels, 760/850 nm wavelengths, about 7.6 Hz sampling rate). Each participant completed one continuous recording of three 5-minute conversations with a confederate. Optode positions are template positions rather than individual digitisations. Questionnaire and demographic tables accompany the release.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,19 +16,21 @@
       "term": "fNIRS"
     },
     {
+      "term": "functional near-infrared spectroscopy"
+    },
+    {
       "term": "natural conversation"
     },
     {
       "term": "fat talk"
     },
     {
-      "term": "body image"
+      "term": "Body Image",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001828"
     },
     {
       "term": "hyperscanning"
-    },
-    {
-      "term": "young women"
     }
   ],
   "related_identifiers": [
@@ -82,7 +84,6 @@
     ".mat",
     ".md",
     ".nirs",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -96,5 +97,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "83e0bdadafab83a8676edba3e8b618d8f55f27cc810246d668c62f88694acdd4"
+  "source_hash": "51f7085d62fbe011c9a54c9b7c57d21648d9d85fc5de240cca2cc30fdc677e24"
 }
