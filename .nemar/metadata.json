@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset of natural conversations about appearance using fNIRS",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 31 female participants during natural conversations about appearance with a confederate. Each continuous recording comprises three 5-minute conversations (pre-test talk, fat talk, post-test talk), acquired with a NIRx NIRSport system at 760/850 nm. The data are provided in BIDS-NIRS format (SNIRF), converted signal-identically from the original OSF release.",
-  "methods_description": "Recordings were acquired with a NIRx NIRSport continuous-wave fNIRS system (16 sources, 16 detectors, 40 channels, 760 and 850 nm, about 7.6 Hz sampling). Each participant completed one continuous recording containing three 5-minute conversations with a confederate. Optode positions are template positions registered virtually to the cortex.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of 31 female participants engaged in natural conversations about appearance with a confederate. Each continuous recording includes three 5-minute conversations: a pre-test talk, a fat talk, and a post-test talk. Data were recorded with a NIRx NIRSport system (760/850 nm, 40 channels) and converted to BIDS-NIRS (SNIRF) format.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport device (16 sources, 16 detectors, 40 channels, 760 and 850 nm) at about 7.63 Hz. Participants held three consecutive 5-minute conversations with a confederate (pre-test talk, fat talk, post-test talk). Optode positions are template positions, and event markers were stored in the SNIRF stimulus data.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,11 +16,6 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "natural conversation"
     },
     {
@@ -30,7 +25,10 @@
       "term": "body image"
     },
     {
-      "term": "hyperscanning-free social interaction"
+      "term": "hyperscanning"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -78,22 +76,14 @@
     "1.86 GB (692 files)"
   ],
   "formats": [
-    ".hdr",
     ".json",
-    ".m",
-    ".mat",
     ".md",
-    ".nirs",
     ".py",
     ".sh",
     ".snirf",
-    ".tri",
     ".tsv",
     ".txt",
-    ".wl1",
-    ".wl2",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
-  "source_hash": "656975d7cfcc3b1ca09f8678fed4cc6f90377dcd3c94934f4ec334866909dc58"
+  "source_hash": "c036d122bbdb509e06d18eae31a7bab29370ef334f13589cd2051961a154295b"
 }
