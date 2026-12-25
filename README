@@ -1,5 +1,7 @@
 # Dataset of natural conversations about appearance using fNIRS
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 ## What this dataset is
 
 BIDS (raw) fNIRS dataset: Dataset of natural conversations about appearance using fNIRS. This deposit contains 31 participant(s); 62 SNIRF recording(s); task(s): conversation. Source record: https://doi.org/10.17605/OSF.IO/HMVSU.
