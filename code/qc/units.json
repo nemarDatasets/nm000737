@@ -1,7 +1,7 @@
 {
  "id": "osf_hmvsu",
  "qc_version": "qc-1",
- "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/osf_hmvsu/bids",
+ "tree": "./fnirs-bids-20261104/work/osf_hmvsu/bids",
  "n_recordings": 31,
  "n_read": 31,
  "read_errors": [],

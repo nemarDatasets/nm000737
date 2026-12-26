@@ -1,9 +1,11 @@
+# Historical conversion review
+
 # Review packet: osf_hmvsu
 
 - cid: osf:hmvsu | family: snirf | census format: nirs; nirx; snirf | device: NIRx | licence: CC-BY-4.0 | census hours 13.87 | census participants 31
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/osf_hmvsu/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/911207ec88/scripts/fnirs_bids (commit 911207ec88)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/911207ec88/scripts/fnirs_bids/configs/osf_hmvsu.json
+- BIDS tree: ./fnirs-bids-20261104/work/osf_hmvsu/bids
+- converter snapshot: ./fnirs-bids-20261104/code/911207ec88/scripts/fnirs_bids (commit 911207ec88)
+- dataset config: ./fnirs-bids-20261104/code/911207ec88/scripts/fnirs_bids/configs/osf_hmvsu.json
 
 ## Gate report
 ```json
@@ -199,7 +201,7 @@ Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 
 - participants.tsv lists the 31 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
 - The release has per-participant tables that are not merged into participants.tsv: data/subjective report/demographics.xlsx (age, gender, height, weight, BMI) and questionnaire.xlsx (OBCS, BISS and PANAS scores after each conversation). data/fNIRS data/participant_ID.xlsx links participant numbers to recording folders.
-- BIDS label sub-pNNN corresponds to participant NNN in those release tables.
+- The participant table uses study labels.
 - Census value, population: Healthy (source: paper (gold)).
 
 ## Conversion

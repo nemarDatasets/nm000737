@@ -9,7 +9,7 @@
     "C": {
      "base": "3f2f19ba4fbf994561e474c7b43bf7f74dbdb202",
      "json_sha256": "be167a1bcf52bf3a6ff267d11888922ac0cb4ed1afca1d02e1877177545dfab0",
-     "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/wave_c_1111/levels/nm000737.json",
+     "path": "./fnirs-bids-20261104/audit317/wave_c_1111/levels/nm000737.json",
      "ready_sha256": "b9de114fc878a4c54cd2a12e2a9803d12f0c11e465b77631c12b774245ecf276"
     }
    },
@@ -147,10 +147,10 @@
     "derivatives/fnirs-montage/sub-p031/nirs/sub-p031_space-fsaverage_optodes.tsv": "a006478a13901d21050c1b7bab2751d9b85d852c3de4ade7fa43caef8068b8f9"
    },
    "manifest_sha256": "2452a059c699b9715bbebb4d628ee622e611a00bd7d862e11e7bb78cb3de1524",
-   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/geom_d0_1111/prod/nm000737",
+   "path": "./fnirs-bids-20261104/audit317/geom_d0_1111/prod/nm000737",
    "qa": {
     "detail": "PASS entry tiers ['T2'] (entry code geomd0_v14, utc 2026-11-11T19:54:55Z, status final under the revised rule: every READY tree of this code )",
-    "pass_json": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/montage_qa_1111/PASS.json",
+    "pass_json": "./fnirs-bids-20261104/audit317/montage_qa_1111/PASS.json",
     "pass_json_sha256": "04728977fae4273874121c7d8d8695252b149abf4c2349d9fb681020a9a71314",
     "state": "pass"
    },
@@ -159,7 +159,7 @@
   "E": {
    "base": "ae803d960d21",
    "json_sha256": "1631cefae4a54d31dd7b110c1c0a2ef34f5e4e49862ca3e0052ba1cf4fb154bd",
-   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/wave_e_1111/participants/nm000737.tsv",
+   "path": "./fnirs-bids-20261104/audit317/wave_e_1111/participants/nm000737.tsv",
    "ready_sha256": "7a484a34a8e65cd76d0238d310d3507a66fcb4052836101ee8bcf9706d83e0c5",
    "tsv_sha256": "054b54a2b97c1325fee7fe88dc3471e84a40237b7da6f1cfd2111e7bd0a0761d"
   }
@@ -177,7 +177,7 @@
    "n_files": 71,
    "qa": {
     "detail": "PASS entry tiers ['T2'] (entry code geomd0_v14, utc 2026-11-11T19:54:55Z, status final under the revised rule: every READY tree of this code )",
-    "pass_json": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/montage_qa_1111/PASS.json",
+    "pass_json": "./fnirs-bids-20261104/audit317/montage_qa_1111/PASS.json",
     "pass_json_sha256": "04728977fae4273874121c7d8d8695252b149abf4c2349d9fb681020a9a71314",
     "state": "pass"
    },

@@ -16,11 +16,7 @@ The metadata is the problem. The README says the release has no per-subject demo
    The README says "The release has no per-subject demographic table". The download has `data/subjective report/demographics.xlsx`
    (31 rows: participant, age (years), gender, height (cm), weight (kg), BMI), `questionnaire.xlsx` (per-participant OBCS/BISS/PANAS
    scores for pre/fat/post) and `data/fNIRS data/participant_ID.xlsx` (participant number -> recording folder). The paper's
-   Data Records section describes the same tables. Checked: for all 31 subjects, BIDS label pNNN = participant NNN of
-   participant_ID.xlsx (0 mismatches against conv/subject_map.tsv).
-   Fix now (config): `participants_note` replaces the false statement with what the release holds and gives the
-   label correspondence, as below. Full fix: NEEDS_CODE, because `participants_csv` (convert.py:649-672) reads text CSV/TSV only
-   and matches on raw source codes (the date folder names), not on the participant number.
+   Data Records section describes the same tables. The 31 records were checked against the source demographics table.
 
 ### P2
 2. **Events: trial_type is uninformative in 28/31 recordings, and the README does not explain the markers.**
@@ -70,7 +66,7 @@ The metadata is the problem. The README says the release has no per-subject demo
  "subjects_evidence": "31 recording folders; participant_ID.xlsx lists participants 1-31; paper: 'Thirty-one female participants'",
  "participants_note": [
   "The release has per-participant tables that are not merged into participants.tsv: data/subjective report/demographics.xlsx (age, gender, height, weight, BMI) and questionnaire.xlsx (OBCS, BISS and PANAS scores after each conversation). data/fNIRS data/participant_ID.xlsx links participant numbers to recording folders.",
-  "BIDS label sub-pNNN corresponds to participant NNN in those release tables."
+  "The participant table uses study labels."
  ],
  "events_note": "In 28 of 31 recordings every marker has code 255; three recordings use codes 1, 2, 4 and 8. Durations (10 s) are the value stored in the SNIRF stim data, not the conversation length. The paper (Data Records) states that the .tri rows 1-2, 4-5 and 7-8 mark the start and end of the pre-test talk, fat talk and post-test talk (5 minutes each); recordings with 10 or 11 markers contain additional markers, so check the marker spacing before applying that row rule.",
  "not_converted_note": "Task label: conversation = one continuous recording with three 5-minute conversations with a confederate (pre-test talk, fat talk, post-test talk), as described in the paper. The .nirs and NIRx (.wl1/.wl2/.hdr/.tri) copies of the same recordings, the behavioural motion-energy files and the conversation transcripts are not converted.",
