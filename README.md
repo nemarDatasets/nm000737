@@ -8,6 +8,10 @@ Yinying Hu (2025). *Dataset of natural conversations about appearance using fNIR
 
 Please cite the data release and [Hu et al. (2025), Scientific Data](https://doi.org/10.1038/s41597-025-05574-9).
 
+## File layout
+
+Each participant directory contains a nirs folder with the recording, acquisition metadata, channel and optode tables, coordinates and events. The root participant table describes the cohort. The derivatives folder contains the montage and NeuralReport.
+
 ## Scope and acquisition
 
 All 31 recording folders in the OSF fNIRS data collection contributed one SNIRF file each. Alternate Homer and NIRx formats, behavioral measures, questionnaires, conversation transcripts and source analysis files remain on OSF. The participant table includes a BIDS label, age and sex.

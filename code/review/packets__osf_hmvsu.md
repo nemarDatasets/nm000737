@@ -3,7 +3,7 @@
 # Review packet: osf_hmvsu
 
 - cid: osf:hmvsu | family: snirf | census format: nirs; nirx; snirf | device: NIRx | licence: CC-BY-4.0 | census hours 13.87 | census participants 31
-- BIDS tree: ./fnirs-bids-20261104/work/osf_hmvsu/bids
+- BIDS tree: .
 - converter snapshot: ./fnirs-bids-20261104/code/911207ec88/scripts/fnirs_bids (commit 911207ec88)
 - dataset config: ./fnirs-bids-20261104/code/911207ec88/scripts/fnirs_bids/configs/osf_hmvsu.json
 
