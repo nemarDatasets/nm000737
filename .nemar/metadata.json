@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset of natural conversations about appearance using fNIRS",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of 31 female participants engaged in natural conversations about appearance with a confederate. Each continuous recording includes three 5-minute conversations: a pre-test talk, a fat talk, and a post-test talk. Data were recorded with a NIRx NIRSport system (760/850 nm, 40 channels) and converted to BIDS-NIRS (SNIRF) format.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport device (16 sources, 16 detectors, 40 channels, 760 and 850 nm) at about 7.63 Hz. Participants held three consecutive 5-minute conversations with a confederate (pre-test talk, fat talk, post-test talk). Optode positions are template positions, and event markers were stored in the SNIRF stimulus data.",
+  "description": "A BIDS-NIRS dataset of raw continuous-wave fNIRS intensity recordings from 31 participants (13.868 hours in total) during natural conversations about appearance. Each participant completed three five-minute conversations with a confederate: a neutral pre-test, an appearance-focused 'fat talk', and a neutral post-test. Recordings use a 16-source, 16-detector NIRSport system (80 channels at 760 and 850 nm), and the dataset includes event tables, channel and optode tables, and a template montage.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRSport system with 16 sources and 16 detectors forming 40 source-detector pairs. Each pair gave two intensity channels at 760 and 850 nm, for 80 channels per recording, sampled at about 7.63 Hz. Each participant held three five-minute conversations with a confederate in order: a neutral pre-test, an appearance-focused 'fat talk', and a neutral post-test. Instrument trigger markers were retained in the event tables.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,6 +16,9 @@
       "term": "fNIRS"
     },
     {
+      "term": "functional near-infrared spectroscopy"
+    },
+    {
       "term": "natural conversation"
     },
     {
@@ -25,10 +28,7 @@
       "term": "body image"
     },
     {
-      "term": "hyperscanning"
-    },
-    {
-      "term": "SNIRF"
+      "term": "social interaction"
     }
   ],
   "related_identifiers": [
@@ -73,9 +73,10 @@
     "nirs"
   ],
   "sizes": [
-    "1.86 GB (692 files)"
+    "236 MB (130 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -85,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c036d122bbdb509e06d18eae31a7bab29370ef334f13589cd2051961a154295b"
+  "source_hash": "7bf973494b8b60179e68ae822f7db75b0e9179e75266f0b84c86885fa9236d50"
 }
