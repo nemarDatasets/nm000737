@@ -10,7 +10,7 @@ Please cite the data release and [Hu et al. (2025), Scientific Data](https://doi
 
 ## Scope and acquisition
 
-All 31 recording folders in the OSF fNIRS data collection contributed one SNIRF file each. Alternate Homer and NIRx formats, behavioral measures, questionnaires, conversation transcripts and source analysis files remain on OSF. The participant table includes a BIDS label, age and sex. No original data archive is bundled here.
+All 31 recording folders in the OSF fNIRS data collection contributed one SNIRF file each. Alternate Homer and NIRx formats, behavioral measures, questionnaires, conversation transcripts and source analysis files remain on OSF. The participant table includes a BIDS label, age and sex.
 
 The paper reports 40 source–detector pairs on a NIRSport system with 16 sources and 16 detectors. Each pair yields two intensity channels at 760 and 850 nm, giving 80 channels per recording. The paper rounds the sampling frequency to 7.6 Hz. The SNIRF time vectors give 7.62939453125 Hz, recorded as 7.62939 Hz in the sidecars. The manufacturer field follows the SNIRF headers (NIRx Medizintechnik GmbH). The paper names Hanxiang Company for the same model.
 
