@@ -65,7 +65,7 @@
   - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
 
 1.0.2
-  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 64c021590b51; MATCH.md: fact by fact, deposit value, data descriptor value, verdict, quote, source/page) and the README section "Paper and verification".
+  - Paper/report match (Bruno 2026-11-08): removed internal paper-match notes/ (match.json: the facts-lane match made against commit 64c021590b51; MATCH.md: fact by fact, deposit value, data descriptor value, verdict, quote, source/page) and the README section "Paper and verification".
   - No copy of the data descriptor added: the licence of the available copy (creativecommons.org/licenses/by-nc-nd/4.0/) does not allow redistribution; citation and short quotes only.
   - dataset_description.json: EthicsApprovals added (only fields that were missing).
   - *_nirs.json: ManufacturersModelName added to 31 sidecar files (descriptive fields stated by the data descriptor); no value from the data changed.
