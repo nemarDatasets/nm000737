@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000737-blue)](https://doi.org/10.82901/nemar.nm000737)
+
 # Dataset of natural conversations about appearance using fNIRS
 
 This BIDS-NIRS dataset contains raw continuous-wave fNIRS intensity recordings from 31 participants. Each participant has one continuous SNIRF file, for 31 recordings and 13.868 hours in total. There are no separate session folders.
