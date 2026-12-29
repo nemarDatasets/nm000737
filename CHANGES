@@ -1,4 +1,5 @@
 1.0.15	2026-12-26
+  - Marked 8 dark channel rows without a heartbeat bad in 3 recordings; README describes them (2026-12-29). No recording changed.
   - Wording on subject labels and source files; this history shortened (2026-12-28).
   - README reconciled with 31 SNIRF recordings; two wavelengths per pair explained; OSF snapshot of 10.17605/osf.io/hmvsu identified.
   - Repacked SNIRF files with placeholder date and time; samples, markers and relative timing unchanged. neuralreport added.

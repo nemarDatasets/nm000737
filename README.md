@@ -18,6 +18,8 @@ All 31 recording folders in the OSF fNIRS data collection contributed one SNIRF 
 
 The paper reports 40 source–detector pairs on a NIRSport system with 16 sources and 16 detectors. Each pair yields two intensity channels at 760 and 850 nm, giving 80 channels per recording. The paper rounds the sampling frequency to 7.6 Hz. The SNIRF time vectors give 7.62939453125 Hz, recorded as 7.62939 Hz in the sidecars. The manufacturer field follows the SNIRF headers (NIRx Medizintechnik GmbH). The paper names Hanxiang Company for the same model.
 
+Eight channel rows are marked `bad` in `*_channels.tsv`: `S1_D3` and `S2_D3` at both wavelengths in `sub-p015`, `S14_D16` at both wavelengths and `S16_D15` at 760 nm in `sub-p012`, and `S16_D15` at 760 nm in `sub-p020`. For at least half of the recording they receive less than 1 % of its typical light, and two tests find no heartbeat. Seven more rows are as dark but stay `good`: six show a heartbeat in the second test (`S8_D7` and `S16_D15` at 760 nm in `sub-p004` and `sub-p008`, `S6_D7` at both wavelengths in `sub-p009`), and `S6_D6` at 760 nm lies in `sub-p018`, where it cannot be tested reliably.
+
 The conversion preserves the intensity samples and relative time vectors. SNIRF subject tags use study labels. Measurement dates and times are fixed placeholders. The montage derivative supplies template coordinates separately from the raw recordings.
 
 ## Task and events
