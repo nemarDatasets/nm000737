@@ -4,8 +4,8 @@ VERDICT: FIX
 
 ## Summary
 Signals are correct: 31/31 SNIRF copied object by object, exact round trip against the separately read source, 331/331
-events, 31 subjects (= paper "Thirty-one female participants"), 13.868 h (= paper). Subject pseudonymisation is needed
-and works: source folders are recording-date codes, replaced by p001-p031, and the SNIRF MeasurementDate is year-month-01.
+events, 31 subjects (= paper "Thirty-one female participants"), 13.868 h (= paper). Labels are neutral
+(p001-p031), and the SNIRF MeasurementDate is a placeholder.
 The metadata is the problem. The README says the release has no per-subject demographic table, but the release has
 `data/subjective report/demographics.xlsx`. The events are unlabelled in 28/31 files, and the task label is unknown.
 
@@ -14,8 +14,8 @@ The metadata is the problem. The README says the release has no per-subject demo
 ### P1
 1. **README "Participants" (dataset_text participants block) states something false; participants.tsv leaves out available data.**
    The README says "The release has no per-subject demographic table". The download has `data/subjective report/demographics.xlsx`
-   (31 rows: participant, age (years), gender, height (cm), weight (kg), BMI), `questionnaire.xlsx` (per-participant OBCS/BISS/PANAS
-   scores for pre/fat/post) and `data/fNIRS data/participant_ID.xlsx` (participant number -> recording folder). The paper's
+   (31 rows: participant, age (years), gender, height (cm), weight (kg), BMI) and `questionnaire.xlsx` (OBCS/BISS/PANAS
+   scores for pre/fat/post). The paper's
    Data Records section describes the same tables. The 31 records were checked against the source demographics table.
 
 ### P2
@@ -76,6 +76,6 @@ The metadata is the problem. The README says the release has no per-subject demo
 ```
 
 ## NEEDS_CODE
-- convert.py:649-672 `participants_csv`: accept .xlsx, and allow the key to be matched through a mapping table (participant_ID.xlsx: participant -> folder), or through a config `id_to_label` map, so demographics.xlsx can populate participants.tsv (age, sex, height, weight, BMI).
+- convert.py:649-672 `participants_csv`: accept .xlsx so that the table can populate participants.tsv (age, sex, height, weight, BMI).
 - dataset_text.py participants block: never print "The release has no per-subject demographic table" when the census inventory lists xlsx/csv files whose names match demographic|participant|subject; print "not checked" instead.
 - dataset_text.py: drop paper-text bullets that repeat an earlier quote.

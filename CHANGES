@@ -1,80 +1,50 @@
 1.0.15	2026-12-26
-  - Reconciled the README with 31 SNIRF recordings and explained the two wavelengths per measurement pair.
-  - Identified the OSF snapshot for 10.17605/osf.io/hmvsu and clarified participant fields and source coverage.
-  - Repacked SNIRF files with fixed date and time placeholders. Preserved samples, markers and relative timing.
-  - Sanitized conversion notes and scripts and refreshed the license text.
-  - Added NeuralReport quality checks.
+  - Wording on subject labels and source files; this history shortened (2026-12-28).
+  - README reconciled with 31 SNIRF recordings; two wavelengths per pair explained; OSF snapshot of 10.17605/osf.io/hmvsu identified.
+  - Repacked SNIRF files with placeholder date and time; samples, markers and relative timing unchanged. neuralreport added.
 
 1.0.14	2026-12-02
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
-  - Replaced local user path with relative path in sourcedata/osf_hmvsu/fNIRS data analysis/code/fNIRS_data_check.m.
-  - Replaced local user path with relative path in sourcedata/osf_hmvsu/fNIRS data analysis/code/fNIRS_data_preprocess.m.
-  - removed 67 auxiliary document/image/debris file(s).
-  - generated factual overview section from dataset metadata.
-  - repaired false no-licence boilerplate for open SPDX licence.
-  - updated sourcedata provenance note in README.
-  - updated wording in the former source inventory.
-  - updated sourcedata provenance note in the former source inventory.
-  - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
+  - Removed 67 auxiliary files; README overview; licence wording corrected.
 
 1.0.13	2026-12-02
-  - Enrichment: SourceDatasets DOI bare.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Enrichment: removed 3 doc/image files.
-  - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
+  - README: citation, licence, ethics and at-a-glance sections. Removed 3 document/image files.
 
 1.0.12	2026-11-26
-  - README: identifier-screen note on the 2 `local-user-path` finding(s), all in source-release files kept unchanged in `sourcedata/` (authors' or lab-computer account folders in script/log paths, no participant information).
-  - Privacy hygiene: replaced the personal Voyager home path in the PATH line of `code/pipeline/fnirs_deposit.sh` with `$HOME/bin`. No data changed.
+  - README note added; a path in code/ replaced. No data changed.
 
 1.0.11
-  - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
+  - Source licence note corrected.
 
 1.0.10
-  - Version 1.0.10 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
+  - Root LICENSE added (CC-BY-4.0).
 
 1.0.9
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
+  - README and GeneratedBy: wording on redistribution.
 
 1.0.8
-  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+  - Outdated README note removed; signal data were not changed.
 
 1.0.7
-  - Funding added: funders and grant numbers as printed in the associated paper (doi:10.1038/s41597-025-05574-9)
+  - Funding added from the paper (doi:10.1038/s41597-025-05574-9).
 
 1.0.6
-  - Updated the title used in this historical release.
-  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
-  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+  - Title updated (no longer in use). GeneratedBy CodeURL points to code/.
 
 1.0.5
+  - No description recorded.
 
 1.0.4
-  - Track 2 wave DCE follow-up (Bruno 2026-11-11), additions only: payload kinds that the earlier wave DCE commit did not add; nothing already in the deposit was changed.
-  - 1 events.json file(s): Levels of the "trial_type" column added (5 code(s)); existing Levels kept.
-  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json, entry 1 of "followups" (the earlier record kept as it was).
+  - Levels of "trial_type" added (5 codes). Provenance: code/track2/wave_dce.json.
 
 1.0.3
-  - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
-  - derivatives/fnirs-montage/: fNIRS montage derivative added (71 text file(s), checked against its MANIFEST.sha256 and the montage QA).
-  - participants.tsv: column(s) age, sex added from per-participant source tables; descriptions in participants.json.
-  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
+  - derivatives/fnirs-montage/ added (71 files). participants.tsv: age and sex added from the source tables.
 
 1.0.2
-  - No copy of the data descriptor added: the licence of the available copy (creativecommons.org/licenses/by-nc-nd/4.0/) does not allow redistribution; citation and short quotes only.
-  - dataset_description.json: EthicsApprovals added (only fields that were missing).
-  - *_nirs.json: ManufacturersModelName added to 31 sidecar files (descriptive fields stated by the data descriptor); no value from the data changed.
-  - README Known issues: 1 disagreement(s) between the data descriptor and the data recorded; the data were kept.
+  - EthicsApprovals added; ManufacturersModelName added to 31 sidecars. README: 1 disagreement between data descriptor and data; the data were kept.
 
 1.0.1
-  - sourcedata/ added: the original release files exactly as downloaded (720 files, 1,887,848,682 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (the former source inventory).
-  - code/ added: converter snapshot 911207ec88, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - code/qc/ added: unit check OK; channel layout VARIES, 0 outlier recordings.
-  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
-  - Updated the title used in this historical release.
+  - Source files (since removed) and code/ added. Unit check OK; channel layout VARIES, 0 outlier recordings.
 
 1.0.0
   - Initial private NEMAR copy.
